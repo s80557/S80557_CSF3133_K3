@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock, Paper, Scissors</title>
+    <!-- external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- title ans instruction -->
+    <header>
+        <h1>Rock, Paper, Scissors</h1>
+        <p>Enter your name, click Start Game, then choose Rock, Paper or Scissors.</p>
+    </header>
+
+    <!-- player input section -->
+    <section id="player">
+        <label for="playerName">Your name:</label>
+        <input type="text" id="playerName" placeholder="Type your name">
+        <button onclick="startGame()">Start Game</button>
+    </section>
+
+    <!-- game section -->
+    <section id="game">
+        <div class="choices">
+            <button onclick="playRound('rock')">Rock</button>
+            <button onclick="playRound('paper')">Paper</button>
+            <button onclick="playRound('scissors')">Scissors</button>
+        </div>
+
+        <div class="arena">
+            <div class="side">
+                <h3>You</h3>
+                <img id="playerImg" src="rock.png" alt="Your choice">
+            </div>
+            <div class="vs">VS</div>
+            <div class="side">
+                <h3>Computer</h3>
+                <img id="computerImg" src="rock.png" alt="Computer's choice">
+            </div>
+        </div>
+    </section>
+
+    <!-- result -->
+    <section id="resultSection">
+        <p id="result"></p>
+        <p class="scoreboard">
+            Wins: <span id="wins">0</span> &nbsp;
+            Losses: <span id="losses">0</span> &nbsp;
+            Draws: <span id="draws">0</span>
+        </p>
+    </section>
+
+    <!-- history section of every round ===== -->
+    <section id="historySection">
+        <h2>History</h2>
+        <table id="history">
+            <tr>
+                <th>Round</th>
+                <th>You</th>
+                <th>Computer</th>
+                <th>Result</th>
+            </tr>
+        </table>
+        <div class="actions">
+            <button onclick="showSummary()">Show Summary</button>
+            <button onclick="resetGame()">Reset</button>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <p id="startTime"></p>
+        &copy; 2026 Computer Science Club
+    </footer>
+
+    <!-- external javascript -->
+    <script src="game.js"></script>
+</body>
+</html>

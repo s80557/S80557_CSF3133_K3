@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 20px;
+    color: #243b53;
+}
+
+section, header, footer {
+    max-width: 800px;
+    margin: 0 auto 16px auto;
+}
+
+/* header */
+header {
+    background: #1f4e79;
+    color: white;
+    padding: 18px 24px;
+    border-radius: 6px;
+}
+header h1 { margin: 0 0 6px 0; }
+header p  { margin: 0; }
+
+/* white cards */
+section {
+    background: white;
+    padding: 16px 24px;
+    border-radius: 6px;
+}
+
+/* Buttons, padding, background colour, pointer cursor, hover */
+button {
+    padding: 10px 20px;
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 6px;
+}
+button:hover {
+    background-color: #3b82c4;
+}
+
+input[type="text"] {
+    padding: 9px;
+    font-size: 15px;
+    border: 1px solid #9fb3c8;
+    border-radius: 4px;
+    margin: 0 8px;
+}
+
+/* Game area */
+.choices { margin-bottom: 16px; }
+
+.arena {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.side { text-align: center; }
+
+/* Images size */
+img {
+    width: 120px;
+    height: 120px;
+}
+
+.vs { font-weight: bold; font-size: 22px; }
+
+/* Result */
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    min-height: 28px;
+    margin: 0 0 10px 0;
+}
+.scoreboard { margin: 0; font-size: 17px; }
+
+/* history table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 14px;
+}
+th, td {
+    border: 1px solid #9fb3c8;
+    padding: 8px;
+    text-align: center;
+}
+th {
+    background-color: #1f4e79;
+    color: white;
+}
+
+/* footer */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #627d98;
+}
