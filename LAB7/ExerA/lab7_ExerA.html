@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+<!-- 
+Error 1 (Line 8): Changed position: static to position, relative so the title can be positioned correctly.
+Error 2 (Line 12): Changed the black background to transparent black.
+Error 3 (Line 39): Changed "slides" to "slide" because the class name was wrong.
+Error 4 (Lines 43-45): Fixed the slide number so all slides can be displayed correctly.
+Error 5 (Line 51): Changed "Join" to "join" because the ID must use the correct capital letters.
+Error 6 (Line 52): Changed <= to < to stop the progress from going over 100%.
+Error 7 (Line 54): Added "%" to make the progress bar width work correctly.
+Error 8 (Line 58): Added a dot before "collapsible" to select the correct class.
+Error 9 (Line 61): Changed = to === to compare values correctly.
+-->
+
+  <nav class="sidenav">
+    <a href="#top">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <main>
+    <!-- Banner -->
+    <div class="banner" id="top">
+      <img src="banner.jpg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </div>
+
+    <!-- Slideshow -->
+    <div id="gallery">
+      <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+      <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+    </div>
+
+    <!-- Progress bar section -->
+    <section id="progress">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar"></div>
+      </div>
+      <p id="percent">0%</p>
+      <p id="message"></p>
+      <button id="join">Join as Volunteer</button>
+      <button id="reset">Reset</button>
+    </section>
+
+    <!-- FAQ section -->
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <button class="collapsible">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button class="collapsible">When is the event?</button>
+      <div class="content"><p>Please check the club notice board for the date and time.</p></div>
+
+      <button class="collapsible">Do I need to bring anything?</button>
+      <div class="content"><p>Bring a water bottle, gloves and a hat.</p></div>
+    </section>
+  </main>
+
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
+

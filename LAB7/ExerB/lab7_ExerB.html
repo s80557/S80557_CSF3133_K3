@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club</title>
+  <!-- external CSS file -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- side navigation -->
+  <nav class="sidenav">
+    <span class="brand">KF</span>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <main class="content">
+
+    <!-- banner -->
+    <header id="home" class="banner">
+      <div class="overlay">
+        <h1>KampusFit</h1>
+        <p>Move together. Grow stronger. Study better.</p>
+      </div>
+    </header>
+
+    <!-- about section -->
+    <section id="about" class="section">
+      <h2>About the club</h2>
+      <p>KampusFit is a student-run fitness club open to every level, from first-time
+         gym-goers to seasoned athletes. We run free weekly sessions on campus,
+         including circuit training, futsal, yoga and morning runs.</p>
+      <p>Our goal is simple: build healthy habits that last beyond exam season,
+         and make friends while sweating it out.</p>
+    </section>
+
+    <!-- coach section -->
+    <section id="coach" class="section">
+      <h2>Meet the coach</h2>
+	  
+      <div class="card">
+        <img class="avatar" src="coach.jpg" alt="Coach Shahiran Akmal">
+        <h3>Shahiran Akmal</h3>
+        <p class="title">Head Coach &amp; Certified Trainer</p>
+        <p>Former state-level sprinter with 8 years of coaching experience.
+           Aiman builds beginner-friendly plans that you can follow alongside lectures.</p>
+
+        <div class="socials">
+          <a href="https://www.instagram.com">Instagram</a>
+          <a href="https://www.facebook.com">Facebook</a>
+          <a href="https://www.x.com">X</a>
+        </div>
+
+        <!-- contact button -->
+        <a class="btn" href="mailto:coach@kampusfit.gmail">Contact</a>
+      </div>
+    </section>
+
+    <!-- join section -->
+    <section id="join" class="join">
+      <div class="form-box">
+        <h2>Join KampusFit</h2>
+
+        <!-- progress bar -->
+        <div class="progress-wrap">
+          <div class="progress-track">
+            <div id="progressBar" class="progress-fill"></div>
+          </div>
+          <p id="progressText" class="progress-text">0%</p>
+        </div>
+
+        <!-- sign-up form -->
+        <form id="signupForm" action="#" method="post">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" required>
+
+          <label for="activity">Preferred activity</label>
+          <select id="activity" name="activity" required>
+            <option value="">Choose an activity</option>
+            <option value="gym">Gym circuit</option>
+            <option value="futsal">Futsal</option>
+            <option value="yoga">Yoga</option>
+            <option value="running">Morning run</option>
+          </select>
+
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- external JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
+
+
